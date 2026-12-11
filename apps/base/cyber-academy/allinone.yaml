@@ -11,6 +11,7 @@ spec:
       owner: academy_owner
       postInitApplicationSQL:
         - "CREATE ROLE academy_runtime LOGIN PASSWORD 'academy-runtime-local-test';"
+        - "GRANT CONNECT ON DATABASE academy TO academy_runtime;"
   managed:
     roles:
       - name: academy_runtime
