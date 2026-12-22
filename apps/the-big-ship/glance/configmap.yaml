@@ -57,8 +57,8 @@ data:
 
                 - type: remote
                   name: Proxmox
-                  url: http://10.8.8.2:27973
-                  token: ldpWPCBb2Qz2V54VusZRRgVTmcY32mKg
+                  url: http://10.8.8.20:27973
+                  token: wB6hSyNM76SMXwscdCXVM0gAw8svPrTB
 
           - size: full
             widgets:
@@ -127,7 +127,4 @@ data:
             widgets:
               - type: dns-stats
                 service: pihole-v6
-                allow-insecure: true
                 url: http://10.8.8.8/
-                password: 000222nosy
-                token: z/g9Ic3f0cYmOKeYVOq21dw//pI1E5QsVtYGav8ZvWs=
