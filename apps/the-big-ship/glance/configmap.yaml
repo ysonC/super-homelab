@@ -94,7 +94,7 @@ data:
 
                   - title: Proxmox
                     allow-insecure: true
-                    check-url: http://10.8.8.2:8006
+                    check-url: http://10.8.8.20:8006
                     url: https://proxmox.ysonsbaolab.dev
                     icon: si:proxmox
 
@@ -108,10 +108,10 @@ data:
                     url: https://grafana.ysonsbaolab.dev
                     icon: si:grafana
 
-                  - title: Uptime-Kuma
-                    check-url: http://10.8.8.12:3001
-                    url: https://uptime-kuma.ysonsbaolab.dev
-                    icon: si:uptimekuma
+                  # - title: Uptime-Kuma
+                  #   check-url: http://10.8.8.12:3001
+                  #   url: https://uptime-kuma.ysonsbaolab.dev
+                  #   icon: si:uptimekuma
 
                   - title: Dozzle
                     check-url: http://dozzle-service.monitoring:8080
@@ -119,7 +119,7 @@ data:
                     icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/dozzle.png
 
                   - title: Hermes
-                    check-url: http://10.8.8.15:8787
+                    check-url: http://10.8.8.15:9120/api/health
                     url: https://hermes.ysonsbaolab.dev
                     icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/hermes-agent.png
 
