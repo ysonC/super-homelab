@@ -10,6 +10,7 @@ This document explains how the homelab is provisioned, deployed, and operated da
 ## GitOps deployment model
 - **FluxCD** continuously reconciles cluster state from Git.
 - **Git is the source of truth** for configuration and workloads.
+- A draft pull request is a proposal, not a deployment. Review changes before merging them into the branch Flux tracks.
 - **Helm/HelmRelease** manages infrastructure components.
 - **Kustomize/Kustomizations** organize application and service manifests.
 
